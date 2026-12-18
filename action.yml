@@ -1,0 +1,63 @@
+name: "OpenAPIDeck Contract Diff & Hygiene Gate"
+description: "Zero-dependency OpenAPI 3.0 / 3.1 breaking-change contract diff auditor and AI-agent safety linter."
+author: "openapideck contributors"
+
+branding:
+  icon: "layers"
+  color: "blue"
+
+inputs:
+  old_spec:
+    description: "Baseline OpenAPI specification path (leave empty to run single-spec lint mode)."
+    required: false
+    default: ""
+  new_spec:
+    description: "Target OpenAPI specification path to audit."
+    required: true
+  fail_on:
+    description: "Minimum severity that fails the check (critical, high, medium, low, none)."
+    required: false
+    default: "high"
+  format:
+    description: "Output report format (text, markdown, json)."
+    required: false
+    default: "markdown"
+  svg_output:
+    description: "Optional file path to export an 880x520 SVG API Contract & Endpoint Map."
+    required: false
+    default: ""
+
+runs:
+  using: "composite"
+  steps:
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - name: Install openapideck
+      shell: bash
+      run: python -m pip install "${{ github.action_path }}"
+    - name: Run OpenAPIDeck contract gate
+      shell: bash
+      env:
+        INPUT_OLD_SPEC: ${{ inputs.old_spec }}
+        INPUT_NEW_SPEC: ${{ inputs.new_spec }}
+        INPUT_FAIL_ON: ${{ inputs.fail_on }}
+        INPUT_FORMAT: ${{ inputs.format }}
+        INPUT_SVG: ${{ inputs.svg_output }}
+      run: |
+        SVG_ARGS=()
+        if [ -n "${INPUT_SVG}" ]; then
+          SVG_ARGS=(--svg "${INPUT_SVG}")
+        fi
+        if [ -n "${INPUT_OLD_SPEC}" ]; then
+          openapideck diff "${INPUT_OLD_SPEC}" "${INPUT_NEW_SPEC}" \
+            --fail-on "${INPUT_FAIL_ON}" \
+            --format "${INPUT_FORMAT}" \
+            "${SVG_ARGS[@]}"
+        else
+          openapideck lint "${INPUT_NEW_SPEC}" \
+            --fail-on "${INPUT_FAIL_ON}" \
+            --format "${INPUT_FORMAT}" \
+            "${SVG_ARGS[@]}"
+        fi

@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" width="880" height="520" role="img" aria-label="openapideck — Zero-Dependency OpenAPI 3.0 / 3.1 Flight-Deck">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="55%" stop-color="#0c1322"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141e30"/>
+      <stop offset="100%" stop-color="#0c1322"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect width="880" height="520" rx="14" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="1" y="1" width="878" height="62" rx="13" fill="#090e1a"/>
+  <rect x="1" y="61" width="878" height="2" fill="url(#accentBar)" opacity="0.85"/>
+
+  <!-- Window Controls & Header -->
+  <circle cx="24" cy="31" r="5.5" fill="#ef4444"/>
+  <circle cx="42" cy="31" r="5.5" fill="#f59e0b"/>
+  <circle cx="60" cy="31" r="5.5" fill="#10b981"/>
+  <text x="82" y="28" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" font-weight="700">openapideck // Acme Cloud Fleet API (OpenAPI 3.1 Flight-Deck)</text>
+  <text x="82" y="47" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11.5">Zero-Dep Python &gt;=3.10  •  Stateful CRUD Mock  •  Contract Diff OAS001–OAS008  •  Policy-Guarded MCP</text>
+
+  <rect x="724" y="16" width="138" height="32" rx="8" fill="#052e22" stroke="#10b981" stroke-width="1.2"/>
+  <text x="793" y="36" text-anchor="middle" fill="#34d399" font-family="ui-monospace, monospace" font-size="12" font-weight="700">100/100 (A+)</text>
+
+  <!-- Column 1: Endpoint Explorer -->
+  <rect x="16" y="78" width="256" height="426" rx="10" fill="url(#card)" stroke="#1e293b" stroke-width="1"/>
+  <text x="30" y="102" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.6">ENDPOINT EXPLORER</text>
+  <line x1="16" y1="114" x2="272" y2="114" stroke="#1e293b" stroke-width="1"/>
+
+  <text x="30" y="136" fill="#64748b" font-family="ui-monospace, monospace" font-size="10" font-weight="700">CLUSTERS (STATEFUL CRUD)</text>
+
+  <!-- Op 1 -->
+  <rect x="26" y="146" width="236" height="32" rx="6" fill="#0b1120" stroke="#1e293b"/>
+  <rect x="34" y="153" width="44" height="18" rx="4" fill="#082f49" stroke="#38bdf8" stroke-width="0.9"/>
+  <text x="56" y="165" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">GET</text>
+  <text x="86" y="166" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="11">/clusters</text>
+
+  <!-- Op 2 (Active) -->
+  <rect x="26" y="184" width="236" height="32" rx="6" fill="#13233a" stroke="#38bdf8" stroke-width="1.1"/>
+  <rect x="34" y="191" width="44" height="18" rx="4" fill="#052e22" stroke="#34d399" stroke-width="0.9"/>
+  <text x="56" y="203" text-anchor="middle" fill="#34d399" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">POST</text>
+  <text x="86" y="204" fill="#ffffff" font-family="ui-monospace, monospace" font-size="11" font-weight="700">/clusters</text>
+
+  <!-- Op 3 -->
+  <rect x="26" y="222" width="236" height="32" rx="6" fill="#0b1120" stroke="#1e293b"/>
+  <rect x="34" y="229" width="44" height="18" rx="4" fill="#082f49" stroke="#38bdf8" stroke-width="0.9"/>
+  <text x="56" y="241" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">GET</text>
+  <text x="86" y="242" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10.5">/clusters/{cluster_id}</text>
+
+  <!-- Op 4 -->
+  <rect x="26" y="260" width="236" height="32" rx="6" fill="#0b1120" stroke="#1e293b"/>
+  <rect x="34" y="267" width="44" height="18" rx="4" fill="#3b2106" stroke="#fbbf24" stroke-width="0.9"/>
+  <text x="56" y="279" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">PATCH</text>
+  <text x="86" y="280" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10.5">/clusters/{cluster_id}</text>
+
+  <!-- Op 5 -->
+  <rect x="26" y="298" width="236" height="32" rx="6" fill="#0b1120" stroke="#1e293b"/>
+  <rect x="34" y="305" width="44" height="18" rx="4" fill="#3b0d11" stroke="#f87171" stroke-width="0.9"/>
+  <text x="56" y="317" text-anchor="middle" fill="#f87171" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">DEL</text>
+  <text x="86" y="318" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10.5">/clusters/{cluster_id}</text>
+
+  <!-- Policy-Guarded MCP Section inside Column 1 -->
+  <line x1="26" y1="348" x2="262" y2="348" stroke="#1e293b" stroke-width="1"/>
+  <text x="30" y="369" fill="#a78bfa" font-family="ui-monospace, monospace" font-size="10" font-weight="700">POLICY-GUARDED STDIO MCP</text>
+
+  <rect x="26" y="380" width="236" height="52" rx="6" fill="#090e1a" stroke="#1e293b"/>
+  <text x="36" y="399" fill="#34d399" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">● api_listClusters [ALLOW]</text>
+  <text x="36" y="418" fill="#f59e0b" font-family="ui-monospace, monospace" font-size="10.5">🔒 api_createCluster [GUARD]</text>
+
+  <rect x="26" y="440" width="236" height="50" rx="6" fill="#090e1a" stroke="#1e293b"/>
+  <text x="36" y="459" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="10">SSRF Host Guard : ACTIVE</text>
+  <text x="36" y="477" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">Auth Redaction  : [REDACTED]</text>
+
+  <!-- Column 2: Stateful Mock Live Console -->
+  <rect x="286" y="78" width="302" height="426" rx="10" fill="url(#card)" stroke="#1e293b" stroke-width="1"/>
+  <text x="302" y="102" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.6">STATEFUL MOCK LIVE CONSOLE</text>
+  <rect x="490" y="88" width="84" height="20" rx="5" fill="#0284c7"/>
+  <text x="532" y="102" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">▶ SEND LIVE</text>
+  <line x1="286" y1="114" x2="588" y2="114" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- 201 Created Card -->
+  <rect x="298" y="126" width="278" height="176" rx="8" fill="#080d17" stroke="#059669" stroke-width="1"/>
+  <rect x="308" y="136" width="96" height="19" rx="4" fill="#052e22"/>
+  <text x="356" y="149" text-anchor="middle" fill="#34d399" font-family="ui-monospace, monospace" font-size="10" font-weight="700">201 CREATED</text>
+  <text x="414" y="149" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">POST /clusters • 0.6ms</text>
+
+  <text x="310" y="173" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">{</text>
+  <text x="322" y="191" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="10.5">"cluster_id": <tspan fill="#a7f3d0">"00000000-0000-4000..."</tspan>,</text>
+  <text x="322" y="209" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="10.5">"name": <tspan fill="#a7f3d0">"acme-gpu-prod"</tspan>,</text>
+  <text x="322" y="227" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="10.5">"region": <tspan fill="#a7f3d0">"us-east"</tspan>,</text>
+  <text x="322" y="245" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="10.5">"node_count": <tspan fill="#fcd34d">16</tspan>,</text>
+  <text x="322" y="263" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="10.5">"status": <tspan fill="#a7f3d0">"ready"</tspan>,</text>
+  <text x="322" y="281" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="10.5">"owner_email": <tspan fill="#a7f3d0">"fleet-ops@example.com"</tspan></text>
+  <text x="310" y="296" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">}</text>
+
+  <!-- 422 Schema Validation Diagnostic Card -->
+  <rect x="298" y="314" width="278" height="176" rx="8" fill="#080d17" stroke="#d97706" stroke-width="1"/>
+  <rect x="308" y="324" width="138" height="19" rx="4" fill="#3b2106"/>
+  <text x="377" y="337" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="10" font-weight="700">422 SCHEMA MISMATCH</text>
+  <text x="454" y="337" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9.5">Contract Guard</text>
+
+  <text x="310" y="362" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">{</text>
+  <text x="322" y="380" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="10.5">"error": <tspan fill="#fde68a">"ContractValidationError"</tspan>,</text>
+  <text x="322" y="398" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="10.5">"status": <tspan fill="#fca5a5">422</tspan>,</text>
+  <text x="322" y="416" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="10.5">"issues": [</text>
+  <text x="334" y="434" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10">{ "location": "body.region",</text>
+  <text x="334" y="451" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10">  "rule": "enum",</text>
+  <text x="334" y="468" fill="#fca5a5" font-family="ui-monospace, monospace" font-size="10">  "message": "Must be us-east|eu-west" }</text>
+  <text x="310" y="484" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">]}</text>
+
+  <!-- Column 3: Breaking-Change Contract Diff Auditor -->
+  <rect x="602" y="78" width="262" height="426" rx="10" fill="url(#card)" stroke="#1e293b" stroke-width="1"/>
+  <text x="618" y="102" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.6">CONTRACT DIFF (v1 -&gt; v2)</text>
+  <line x1="602" y1="114" x2="864" y2="114" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Alert OAS001 -->
+  <rect x="614" y="126" width="238" height="62" rx="7" fill="#0b1120" stroke="#1e293b"/>
+  <rect x="614" y="126" width="4" height="62" rx="2" fill="#ef4444"/>
+  <text x="626" y="145" fill="#f87171" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">OAS001 [CRITICAL] BREAKING</text>
+  <text x="626" y="163" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10">GET /legacy/metrics</text>
+  <text x="626" y="179" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">Removed documented HTTP endpoint</text>
+
+  <!-- Alert OAS002 -->
+  <rect x="614" y="198" width="238" height="62" rx="7" fill="#0b1120" stroke="#1e293b"/>
+  <rect x="614" y="198" width="4" height="62" rx="2" fill="#ef4444"/>
+  <text x="626" y="217" fill="#f87171" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">OAS002 [CRITICAL] BREAKING</text>
+  <text x="626" y="235" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10">POST /clusters</text>
+  <text x="626" y="251" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">New required prop: cost_center_code</text>
+
+  <!-- Alert OAS003 -->
+  <rect x="614" y="270" width="238" height="62" rx="7" fill="#0b1120" stroke="#1e293b"/>
+  <rect x="614" y="270" width="4" height="62" rx="2" fill="#f97316"/>
+  <text x="626" y="289" fill="#fb923c" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">OAS003 [HIGH] TYPE DRIFT</text>
+  <text x="626" y="307" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10">Cluster.node_count</text>
+  <text x="626" y="323" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">Incompatible integer -&gt; string change</text>
+
+  <!-- Alert OAS004 -->
+  <rect x="614" y="342" width="238" height="62" rx="7" fill="#0b1120" stroke="#1e293b"/>
+  <rect x="614" y="342" width="4" height="62" rx="2" fill="#f97316"/>
+  <text x="626" y="361" fill="#fb923c" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">OAS004 [HIGH] FIELD DROP</text>
+  <text x="626" y="379" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10">GET /quotas (200 OK)</text>
+  <text x="626" y="395" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">Dropped monthly_budget_cents field</text>
+
+  <!-- Alert OAS005 & OAS007 Summary -->
+  <rect x="614" y="414" width="238" height="76" rx="7" fill="#0b1120" stroke="#1e293b"/>
+  <rect x="614" y="414" width="4" height="76" rx="2" fill="#eab308"/>
+  <text x="626" y="433" fill="#facc15" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">OAS005–OAS008 HYGIENE</text>
+  <text x="626" y="452" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="10">• Auth tightened on public /quotas</text>
+  <text x="626" y="468" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="10">• Unbounded agent input maxLength</text>
+  <text x="626" y="483" fill="#f87171" font-family="ui-monospace, monospace" font-size="10" font-weight="700">Recommended SemVer: MAJOR</text>
+</svg>

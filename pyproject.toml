@@ -1,0 +1,96 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openapideck"
+version = "0.1.0"
+description = "Zero-dependency OpenAPI 3.0 / 3.1 Flight-Deck: Instant Stateful Local Mock REST Server, Breaking-Change Contract Diff Auditor, Dark-Mode Interactive API Explorer & Policy-Guarded stdio MCP Bridge."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "openapideck contributors" }
+]
+keywords = [
+    "openapi",
+    "openapi3",
+    "swagger",
+    "mock-server",
+    "contract-testing",
+    "breaking-changes",
+    "api-diff",
+    "api-explorer",
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "cli",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Environment :: Web Environment",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP :: HTTP Servers",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Testing",
+    "Typing :: Typed",
+]
+dependencies = [
+    'tomli>=2.0.1; python_version < "3.11"',
+]
+
+[project.urls]
+Homepage = "https://github.com/chuanfeng-he/openapideck"
+Repository = "https://github.com/chuanfeng-he/openapideck"
+Issues = "https://github.com/chuanfeng-he/openapideck/issues"
+Changelog = "https://github.com/chuanfeng-he/openapideck/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=5.0.0",
+    "ruff>=0.6.0",
+    "mypy>=1.10.0",
+]
+
+[project.scripts]
+openapideck = "openapideck.cli:main"
+oasdeck = "openapideck.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+openapideck = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+packages = ["openapideck"]
+
+[[tool.mypy.overrides]]
+module = "openapideck.config"
+warn_unused_ignores = false
+
