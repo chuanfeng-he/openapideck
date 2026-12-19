@@ -1,4 +1,6 @@
 # `openapideck`
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chuanfeng-he-openapideck-de1a36db/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chuanfeng-he-openapideck-de1a36db)
+
 
 <p align="center">
   <img src="assets/badge.svg" alt="openapideck badge" />
